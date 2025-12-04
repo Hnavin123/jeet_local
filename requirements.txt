@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+
+sqlalchemy
+psycopg2-binary
+
+python-dotenv
+
+pydantic
+pydantic-settings
+
+# Optional but recommended for UUID generation in Postgres
+pgvector
+
+logging
